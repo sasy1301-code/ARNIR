@@ -1217,7 +1217,7 @@ a.ct-row:hover b{color:var(--purple)}
               <span>Professional experience</span>
               <select name="exp">
                 <option value="">Select your experience level</option>
-                <option>Entry level / no prior experience</option>
+                <option>Entry level / no previous experience</option>
                 <option>Less than 2 years</option>
                 <option>2&ndash;5 years</option>
                 <option>5&ndash;10 years</option>
@@ -1226,19 +1226,19 @@ a.ct-row:hover b{color:var(--purple)}
             </label>
           </div>
           <label class="fld">
-            <span>Tell us a little about yourself <i>(optional)</i></span>
-            <textarea name="about" rows="4" placeholder="Your background, what you do best, and what you are looking for&hellip;"></textarea>
+            <span>Tell us about yourself <i>(optional)</i></span>
+            <textarea name="about" rows="4" placeholder="Share your background, strengths, and the opportunities you&rsquo;re looking for."></textarea>
           </label>
           <label class="fld">
-            <span>Upload your CV / R&eacute;sum&eacute; *</span>
-            <span class="upl"><input name="cv" type="file" accept=".pdf,.doc,.docx" required><b>Click to upload your CV</b><i>PDF, DOC or DOCX &middot; Maximum 10 MB</i><em id="cvName"></em></span>
+            <span>Attach your resume *</span>
+            <span class="upl"><input name="cv" type="file" accept=".pdf,.doc,.docx" required><b>Click to upload your resume</b><i>PDF, DOC or DOCX &middot; Maximum 10 MB</i><em id="cvName"></em></span>
           </label>
-          <label class="chk"><input name="consent" type="checkbox" required><span>I agree that ARNIR GROUP may use the information I provide to review my application and contact me about potential employment opportunities, in accordance with the <a href="privacy.html">Privacy Policy</a>.</span></label>
+          <label class="chk"><input name="consent" type="checkbox" required><span>I agree that ARNIR GROUP may use the information I provide to review my application and contact me about employment opportunities, in accordance with the <a href="privacy.html">Privacy Policy</a>.</span></label>
           <div class="ct-send">
             <button type="submit" class="btn btn-p"><span>Submit application</span><svg class="ar" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.6 8h10.6M9.2 3.6L13.4 8l-4.2 4.4"/></svg></button>
           </div>
-          <p class="ct-note"><span>Sending an application does not guarantee an interview, an offer or a response.</span></p>
-          <p class="ct-ok" id="cvOk" hidden>Thanks &ndash; an email window should open with your details. Please attach your CV to that email before sending.</p>
+          <p class="ct-note"><span>Submitting an application does not guarantee an interview, a job offer, or a response.</span></p>
+          <p class="ct-ok" id="cvOk" hidden>Your email application should open with your details filled in. Attach your resume to the email before sending it.</p>
         </form>
       </div>
       <aside class="ct-side rv rv-d1">
@@ -1298,7 +1298,7 @@ a.ct-row:hover b{color:var(--purple)}
     var g=function(k){ return (f.elements[k].value||'').trim(); };
     var body=['Application type: '+g('type'),'Name: '+g('name'),'Phone: '+g('phone'),'Email: '+g('email'),
       'City / region: '+(g('city')||'-'),'Area of interest: '+(g('area')||'-'),'Experience: '+(g('exp')||'-'),'',
-      'About:',g('about')||'(none)','','CV file: '+(cv.files[0]?cv.files[0].name:'')+' (please attach to this email)'].join('\n');
+      'About:',g('about')||'(none)','','Resume file: '+(cv.files[0]?cv.files[0].name:'')+' (please attach to this email)'].join('\n');
     var sub='Job application - '+g('type')+' - '+g('name');
     document.getElementById('cvOk').hidden=false;
     window.location.href='mailto:office@arnir.co.il?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
